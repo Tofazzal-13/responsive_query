@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resonsive Flex</title>
+    <style>
+        .container{
+            display: flex;
+            gap: 30px;
+        }
+        .box{
+            background-color: teal;
+            padding: 20px;
+            border-radius: 10px;
+            color: white;
+        }
+        .box_container{
+            margin-top: 30px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        .items{
+            width: 100px;
+            background-color: tomato;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+    
+        }
+        @media screen and (max-width:576px){
+            .container{
+                flex-direction: column;
+            }
+            .items{
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h2>lets Explore flex</h2>
+    <div class="container">
+        <div class="box">
+        <h3>box-1</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo quisquam eveniet eaque soluta saepe aliquid illum pariatur sed veniam? Repellendus id delectus, et magnam vel ab perspiciatis aperiam magni modi.</p>
+        </div>
+        <div class="box">
+            <h3>box-2</h3>
+            <p>Ipsam recusandae quo omnis explicabo, ut quisquam animi modi nihil debitis, non laudantium! Iure recusandae reprehenderit, consectetur est animi repudiandae libero at praesentium ipsa illum nam hic tempora dignissimos molestiae?</p>
+        </div>
+    </div>
+    <div class="box_container">
+        <div class="items">
+            <h2>box - 1</h2>
+        </div>
+        <div class="items">
+            <h2>box - 2</h2>
+        </div>
+        <div class="items">
+            <h2>box - 3</h2>
+        </div>
+        <div class="items">
+            <h2>box - 4</h2>
+        </div>
+        <div class="items">
+            <h2>box - 5</h2>
+        </div>
+        <div class="items">
+            <h2>box - 6</h2>
+        </div>
+        <div class="items">
+            <h2>box - 7</h2>
+        </div>
+        <div class="items">
+            <h2>box - 8</h2>
+        </div>
+        <div class="items">
+            <h2>box - 9</h2>
+        </div>
+        <div class="items">
+            <h2>box - 10</h2>
+        </div>
+        <div class="items">
+            <h2>box - 11</h2>
+        </div>
+        <div class="items">
+            <h2>box - 12</h2>
+        </div>
+        <div class="items">
+            <h2>box - 13</h2>
+        </div>
+        <div class="items">
+            <h2>box - 14</h2>
+        </div>
+        <div class="items">
+            <h2>box - 15</h2>
+        </div>
+        <div class="items">
+            <h2>box - 16</h2>
+        </div>
+        <div class="items">
+            <h2>box - 17</h2>
+        </div>
+        <div class="items">
+            <h2>box - 18</h2>
+        </div>
+        <div class="items">
+            <h2>box - 19</h2>
+        </div>
+        <div class="items">
+            <h2>box - 20</h2>
+        </div>
+    </div>
+</body>
+</html>
