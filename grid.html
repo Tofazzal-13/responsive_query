@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid big_layout</title>
+    <style>
+        .container{
+            display: grid;
+            gap: 20px;
+            grid-template-columns: repeat(4,1fr);
+            grid-template-rows: repeat(3,200px) 50px 50px;
+        }
+        .box{
+            background-color: gray;
+            padding: 10px;
+        }
+        #sidebar{
+            grid-row: span 5;
+        }
+        .footer{
+            grid-column: span 3;
+        }
+
+        @media screen and (max-width:575px){
+            .container{
+                display: grid;
+                gap: 10px;
+                grid-template-columns: 100px repeat(1,1fr);
+                grid-template-rows: repeat(9,100px) 40px 40px;
+            }
+            #sidebar{
+                grid-row: span 11;
+            }
+            .footer{
+                grid-column: span 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div id="sidebar" class="box">box_1</div>
+        <div class="box">box_2</div>
+        <div class="box">box_3</div>
+        <div class="box">box_4</div>
+        <div class="box">box_5</div>
+        <div class="box">box_6</div>
+        <div class="box">box_7</div>
+        <div class="box">box_8</div>
+        <div class="box">box_9</div>
+        <div class="box">box_10</div>
+        <div class="box footer">box_11</div>
+        <div class="box footer">box_12</div>
+    </div>
+</body>
+</html>
